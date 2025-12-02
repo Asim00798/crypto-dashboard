@@ -1,0 +1,122 @@
+/* Price change animations */
+.price-flash-up {
+  background-color: rgba(25, 135, 84, 0.1) !important;
+}
+
+.price-flash-down {
+  background-color: rgba(220, 53, 69, 0.1) !important;
+}
+
+.price-changing {
+  animation: pulse 0.5s ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+    font-weight: 700;
+  }
+}
+
+/* Crypto row hover effect */
+.crypto-row {
+  transition: all 0.2s ease-in-out;
+}
+
+.crypto-row:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+  transform: translateX(2px);
+}
+
+/* Crypto logo animation */
+.crypto-logo {
+  transition: transform 0.2s ease-in-out;
+}
+
+.crypto-row:hover .crypto-logo {
+  transform: scale(1.1);
+}
+
+/* Crypto name hover */
+.crypto-name {
+  transition: color 0.2s ease-in-out;
+}
+
+.crypto-name:hover {
+  color: #0d6efd !important;
+}
+
+/* Star button animation */
+.star-btn {
+  transition: all 0.2s ease-in-out;
+}
+
+.star-btn:hover {
+  transform: scale(1.1);
+}
+
+.star-btn:active {
+  transform: scale(0.95);
+}
+
+/* Sticky header */
+.sticky-top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #f8f9fa;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Responsive table improvements */
+@media (max-width: 768px) {
+  .table-responsive {
+    font-size: 0.875rem;
+  }
+  
+  .crypto-logo {
+    width: 24px !important;
+    height: 24px !important;
+  }
+}
+
+/* Badge improvements */
+.badge {
+  font-weight: 600;
+  padding: 0.35em 0.65em;
+  border-radius: 0.375rem;
+}
+
+.bg-success-subtle {
+  background-color: rgba(25, 135, 84, 0.1);
+  border: 1px solid rgba(25, 135, 84, 0.2);
+}
+
+.bg-danger-subtle {
+  background-color: rgba(220, 53, 69, 0.1);
+  border: 1px solid rgba(220, 53, 69, 0.2);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Loading skeleton animation */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.skeleton {
+  animation: shimmer 2s infinite;
+  background: linear-gradient(to right, #f0f0f0 4%, #e0e0e0 25%, #f0f0f0 36%);
+  background-size: 1000px 100%;
+}
